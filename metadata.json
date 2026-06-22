@@ -1,0 +1,6 @@
+{
+  "name": "智慧供應鏈導航",
+  "description": "智慧供應鏈導航 - 全球行情概覽、智能對接、採購偏好配置與實時物料推薦、AI合約合規助手",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
